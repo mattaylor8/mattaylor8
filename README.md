@@ -1,16 +1,13 @@
-## Hi there 👋
+# About me
+I'm a psychiatry doctor and NIHR Academic Clinical Fellow, with interests in healthcare data science, digital mental health and the safe application of artificial intelligence in clinical practice.
 
-<!--
-**mattaylor8/mattaylor8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm currently undertaking an MSt in Healthcare Data Science at the University of Cambridge, in which I am supported by a Master's Degree Scholarship awarded by Health Data Research UK and Diabetes UK, and am an alumnus of the NHS Topol Digital Fellowship.
 
-Here are some ideas to get you started:
+## Research interests
+- Digital phenotyping and wearable technologies within mental health
+- Cardiometabolic comorbidity in severe mental illnesses
+- Mental health AI safety
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical interests
+- R and reproducible statistical analysis
+- Flutter and mobile application development
